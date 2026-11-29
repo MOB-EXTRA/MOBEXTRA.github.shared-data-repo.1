@@ -1,0 +1,23 @@
+{
+  "slug": "boq-excel-template",
+  "type": "Excel BOQ Template",
+  "title": "Automated Bill of Quantities (BOQ) Workbook",
+  "description": "Ready-to-use Microsoft Excel estimation template featuring automated material takeoffs, dynamic unit-cost formulas, and print-ready summary sheets.",
+  "status": "Completed",
+  "area": {
+    "value": "NA",
+    "unit": "NA"
+  },
+  "location": "Microsoft Excel (.xlsx)",
+  "budget": {
+    "currency": "PHP",
+    "minimum": 200,
+    "maximum": 200,
+    "display": "₱200.00"
+  },
+  "completed": "2026-09",
+  "scope": ["Excel VBA", "BOQ Formulas", "Cost Summary"],
+  "qualityAssurance": "Formula-Audited · Print-Ready Layout",
+  "coverImage": "3.jpg",
+  "images": ["2.jpg", "3.jpg", "4.jpg", "5.jpg", "6.jpg"]
+}
