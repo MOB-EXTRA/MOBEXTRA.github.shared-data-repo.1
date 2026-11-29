@@ -5,20 +5,20 @@
   "description": "Structural supervision, material coordination, and cost-disciplined execution.",
   "status": "Completed",
   "area": {
-    "value": 145,
+    "value": 95.2,
     "unit": "sqm"
   },
-  "location": "Dipolog City, Zamboanga del Norte",
+  "location": "Galas, Dipolog City, Zamboanga del Norte",
   "budget": {
     "currency": "PHP",
     "minimum": 2500000,
     "maximum": 5000000,
-    "display": "₱2.5M – ₱5.0M"
+    "display": "₱1.2M"
   },
   "completed": "2026-09",
   "scope": ["Supervision", "BOQ"],
   "qualityAssurance": "QA/QC & Code Checked",
-  "coverImage": "20260905_173016.jpg",
+  "coverImage": "20260915_165449.jpg",
   "images": [
     "20260905_173016.jpg",
     "20260905_173211.jpg",
