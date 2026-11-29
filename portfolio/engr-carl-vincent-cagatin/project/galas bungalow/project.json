@@ -1,0 +1,31 @@
+{
+  "slug": "galas-bungalow",
+  "type": "Residential House",
+  "title": "Modern Single-Family Residence",
+  "description": "Structural supervision, material coordination, and cost-disciplined execution.",
+  "status": "Completed",
+  "area": {
+    "value": 145,
+    "unit": "sqm"
+  },
+  "location": "Dipolog City, Zamboanga del Norte",
+  "budget": {
+    "currency": "PHP",
+    "minimum": 2500000,
+    "maximum": 5000000,
+    "display": "₱2.5M – ₱5.0M"
+  },
+  "completed": "2026-09",
+  "scope": ["Supervision", "BOQ"],
+  "qualityAssurance": "QA/QC & Code Checked",
+  "coverImage": "20260905_173016.jpg",
+  "images": [
+    "20260905_173016.jpg",
+    "20260905_173211.jpg",
+    "20260907_172310.jpg",
+    "20260911_180417.jpg",
+    "20260915_165449.jpg",
+    "20261008_120832.jpg",
+    "20261008_121057.jpg"
+  ]
+}
