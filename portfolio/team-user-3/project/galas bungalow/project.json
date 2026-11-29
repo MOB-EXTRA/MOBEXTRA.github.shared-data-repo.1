@@ -2,7 +2,7 @@
   "slug": "galas-bungalow",
   "type": "Residential House",
   "title": "Modern Single-Family Residence",
-  "description": "Structural supervision, material coordination, and cost-disciplined execution.",
+  "description": "End-to-end turnkey execution—from 3D SketchUp modeling and BOQ cost estimation to direct labor management and full site construction.",
   "status": "Completed",
   "area": {
     "value": 95.2,
@@ -16,8 +16,8 @@
     "display": "₱1.2M"
   },
   "completed": "2026-09",
-  "scope": ["Supervision", "BOQ"],
-  "qualityAssurance": "QA/QC & Code Checked",
+  "scope": ["SketchUp 3D", "BOQ", "Turnkey Build"],
+  "qualityAssurance": "End-to-End Turnkey Delivery · QA/QC",
   "coverImage": "20260915_165449.jpg",
   "images": [
     "20260905_173016.jpg",
