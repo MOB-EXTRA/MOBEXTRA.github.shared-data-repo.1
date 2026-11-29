@@ -1,0 +1,23 @@
+{
+  "slug": "vile-tempest-official-site",
+  "type": "Gaming Portal",
+  "title": "Vile Tempest Official — Gaming & Utilities Hub",
+  "description": "Custom client-side web platform featuring CODM test build tracking, redeem code directories, community feedback reviews, and player utilities.",
+  "status": "Live",
+  "area": {
+    "value": "NA",
+    "unit": "NA"
+  },
+  "location": "GitHub Pages · Web Platform",
+  "budget": {
+    "currency": "PHP",
+    "minimum": "NA",
+    "maximum": "NA",
+    "display": "Free / Open Access"
+  },
+  "completed": "2026-11",
+  "scope": ["HTML/CSS/JS", "Firebase", "Player Utilities"],
+  "qualityAssurance": "Mobile-Responsive · Client-Side",
+  "coverImage": "2.jpg",
+  "images": ["2.jpg"]
+}
