@@ -1,6 +1,14 @@
 // Centralized CODM Redeem Codes Database (TOP  NEWEST)
 const redeemCodesData = `
 
+r-code: 7NAM1CHIENTUYEN
+version: Vietnam
+data-added: Dec 6, 2026
+
+r-code: TKS4TUNING
+version: Garena
+data-added: Dec 6, 2026
+
 r-code: CODMGIFTH8D4
 version: Garena
 data-added: Dec 5, 2026
