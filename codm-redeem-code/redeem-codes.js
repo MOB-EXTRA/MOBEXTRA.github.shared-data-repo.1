@@ -1,6 +1,14 @@
 // Centralized CODM Redeem Codes Database (TOP  NEWEST)
 const redeemCodesData = `
 
+r-code: FINALCIRCLE
+version: Garena
+data-added: Dec 7, 2026
+
+r-code: CODM7R8X4NP
+version: Garena
+data-added: Dec 7, 2026
+
 r-code: 7NAM1CHIENTUYEN
 version: Vietnam
 data-added: Dec 6, 2026
