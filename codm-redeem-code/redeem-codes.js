@@ -1,6 +1,10 @@
 // Centralized CODM Redeem Codes Database (TOP  NEWEST)
 const redeemCodesData = `
 
+r-code: SANTAONDUTY11
+version: Garena
+data-added: Dec 11, 2026
+
 r-code: FINALCIRCLE
 version: Garena
 data-added: Dec 7, 2026
