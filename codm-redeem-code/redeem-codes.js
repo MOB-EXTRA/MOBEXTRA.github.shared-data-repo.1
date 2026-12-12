@@ -1,6 +1,14 @@
 // Centralized CODM Redeem Codes Database (TOP  NEWEST)
 const redeemCodesData = `
 
+r-code: DEBCZBZNNA
+version: Garena
+data-added: Dec 12, 2026
+
+r-code: DEBBZBZKP8
+version: Garena
+data-added: Dec 12, 2026
+
 r-code: SANTAONDUTY11
 version: Garena
 data-added: Dec 11, 2026
