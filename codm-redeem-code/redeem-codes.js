@@ -1,6 +1,14 @@
 // Centralized CODM Redeem Codes Database (TOP  NEWEST)
 const redeemCodesData = `
 
+r-code: DEBIZBZXBE
+version: Garena
+data-added: Dec 19, 2026
+
+r-code: DEBHZBZ9GF
+version: Garena
+data-added: Dec 19, 2026
+
 r-code: DEBFZBZFBN
 version: Garena
 data-added: Dec 13, 2026
