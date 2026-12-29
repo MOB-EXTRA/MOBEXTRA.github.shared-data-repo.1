@@ -1,20 +1,28 @@
 // Centralized MLBB Redeem Codes Database (TOP NEWEST)
-const redeemCodesData = `
-
-r-code: es721azy3
-version: MLBB
-data-added: Nov 18, 2026
-
-r-code: k0m3fvyza
-version: MLBB
-data-added: Nov 18, 2026
-
-r-code: se237hey1
-version: MLBB
-data-added: Nov 18, 2026
-
-r-code: HOLAMLBB
-version: MLBB
-data-added: Nov 18, 2026
-
-`;
+// Each entry contains code, reward description, region/version, and date added.
+const redeemCodesData = [
+  {
+    "r-code": "es721azy3",
+    "description": "Reward details not available",
+    "version": "MLBB",
+    "data-added": "Nov 18, 2026"
+  },
+  {
+    "r-code": "k0m3fvyza",
+    "description": "Reward details not available",
+    "version": "MLBB",
+    "data-added": "Nov 18, 2026"
+  },
+  {
+    "r-code": "se237hey1",
+    "description": "Reward details not available",
+    "version": "MLBB",
+    "data-added": "Nov 18, 2026"
+  },
+  {
+    "r-code": "HOLAMLBB",
+    "description": "Reward details not available",
+    "version": "MLBB",
+    "data-added": "Nov 18, 2026"
+  }
+];
