@@ -2,6 +2,12 @@
 // Entries include code, reward description, region/version, and date added.
 const redeemCodesData = [
     {
+        "r-code":  "CODMGIFT3J6P",
+        "description":  "Colossus Crate",
+        "version":  "Garena",
+        "data-added":  "Jan 1, 2027"
+    },
+    {
         "r-code":  "แบร่ผีหลอก",
         "description":  "Evil Science Crate x3",
         "version":  "Garena",
